@@ -124,7 +124,7 @@ diabetes-classification-ml/
 
 ## GitHub Repository
 
-[View My Diabetes Classification Project](https://github.com/malyikariasat/diabetes-classification-ml)
+[View My Diabetes Classification Project](https://github.com/malyikariasat/diabetes-classification-mlops)
 
 ---
 
