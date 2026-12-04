@@ -5,6 +5,17 @@
 I developed this machine learning project to perform diabetes classification using Python and Scikit-learn. Throughout this project, I implemented a complete workflow, starting from dataset exploration and preprocessing to model training, evaluation, and data version control using Git and DVC.
 
 My objective was to build and evaluate multiple classification models while maintaining proper version control of datasets, processed files, and trained models.
+## Dataset
+- Total records: 5000
+- Input features: 15
+- Target column: diabetes
+- Target classes: 0 and 1
+
+## Data Preprocessing
+- 80/20 stratified train-test split
+- Min-Max scaling
+- SMOTE applied only to training data
+- Original test data kept untouched
 
 ## What I Implemented
 
